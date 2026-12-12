@@ -1,7 +1,7 @@
 {:paths ["src" "resources"]
  :deps  {org.clojure/clojure               {:mvn/version "1.12.4"}
          party.donut/system                {:mvn/version "1.0.258"}
-         http-kit/http-kit                 {:mvn/version "2.9.0-beta3"}
+         http-kit/http-kit                 {:mvn/version "2.9.0"}
          metosin/muuntaja                  {:mvn/version "0.6.11"}
          metosin/reitit-ring               {:mvn/version "0.10.1"}
          ring/ring-core                    {:mvn/version "1.15.2"}
